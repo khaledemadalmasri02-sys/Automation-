@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.BotForge" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#10E2D8</item>
+        <item name="colorOnPrimary">#001A1A</item>
+    </style>
+</resources>

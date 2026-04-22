@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BotForge Runner</string>
+    <string name="service_label">BotForge Automation</string>
+    <string name="service_description">Lets BotForge perform taps and swipes for game automation tasks. Enable in Accessibility settings.</string>
+    <string name="api_base_label">BotForge API base URL</string>
+    <string name="bot_id_label">Bot ID</string>
+    <string name="status_label">Status</string>
+    <string name="open_settings">Open Accessibility Settings</string>
+    <string name="save">Save</string>
+</resources>
